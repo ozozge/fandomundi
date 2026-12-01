@@ -262,6 +262,30 @@
 
     .mascot-kin:hover { color: var(--orange-bright); }
 
+    .mascot-socials {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .social-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      border: 1px solid rgba(212,106,31,0.5);
+      color: var(--orange);
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .social-pill:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #fff;
+    }
+
     .mascot-about {
       font-size: 12px;
       color: rgba(255,255,255,0.65);
@@ -392,6 +416,8 @@
     // name: mascot name
     // image: path to mascot picture (a transparent PNG looks best)
     // twitter: mascot's X/Twitter handle, e.g. "@handle" (optional)
+    // instagram: full Instagram URL (optional)
+    // tiktok: full TikTok URL (optional)
     // parents: array of { name, img } — img is optional (initials show if missing)
     // about: short description (optional)
     // facts: array of { label, value } — e.g. Birthday, Debut (optional)
@@ -402,6 +428,8 @@
         name: "Nongzon",
         image: "mascots/nongzon.jpg",
         twitter: "@NongZon_Domundi",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/nongzon_dmdbaby",
+        tiktok: "https://www.tiktok.com/@nongzon_dmdbabys",
         parents: [
           { name: "Zee",   img: "artists/zee.jpg" },
           { name: "Nunew", img: "artists/nunew.jpg" }
@@ -414,6 +442,8 @@
         name: "Rainy",
         image: "mascots/rainy.jpg",
         twitter: "@Rainy_Domundi",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/rainy_dmdbaby",
+        tiktok: "https://www.tiktok.com/@rainy_dmdbaby",
         parents: [
           { name: "Tle",   img: "artists/tle.jpg" },
           { name: "FirstOne", img: "artists/Firstone.jpg" }
@@ -426,6 +456,8 @@
         name: "OhAe",
         image: "mascots/ohae.jpg",
         twitter: "@OhAe_Domundi",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/ohae_dmdbaby",
+        tiktok: "https://www.tiktok.com/@ohae_dmdbaby",
         parents: [
           { name: "Keng",   img: "artists/keng.jpg" },
           { name: "Namping", img: "artists/namping.jpg" }
@@ -438,6 +470,8 @@
         name: "HeartDy",
         image: "mascots/heartdy.jpg",
         twitter: "@HeartDy_DMD",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/heartdy_dmdbaby",
+        tiktok: "https://www.tiktok.com/@heartdy_dmdbaby",
         parents: [
           { name: "Max",   img: "artists/max.jpg" },
           { name: "Nat", img: "artists/nat.jpg" }
@@ -450,6 +484,8 @@
         name: "Alinor",
         image: "mascots/alinor.jpg",
         twitter: "@Alinor_Domundi",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/alinor_dmdbaby",
+        tiktok: "https://www.tiktok.com/@alinor_dmdbaby",
         parents: [
           { name: "Tutor",   img: "artists/tutor.jpg" },
           { name: "Yim", img: "artists/yim.jpg" }
@@ -462,6 +498,8 @@
         name: "JookKroo",
         image: "mascots/jookkroo.jpg",
         twitter: "@JookKroo_DMD",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/jookkroo_dmdbaby",
+        tiktok: "https://www.tiktok.com/@jookkroo_dmdbabys",
         parents: [
           { name: "Net",   img: "artists/net.jpg" },
           { name: "JJ", img: "artists/jj.jpg" }
@@ -474,6 +512,8 @@
         name: "MrToky",
         image: "mascots/MrToky.jpg",
         twitter: "@MrToky_Domundi",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/mr.toky_dmdbaby",
+        tiktok: "https://www.tiktok.com/@mr.toky_dmdbabys",
         parents: [
           { name: "Thomas",   img: "artists/thomas.jpg" },
           { name: "Kong", img: "artists/kong.jpg" }
@@ -486,6 +526,8 @@
         name: "MhiiPraew",
         image: "mascots/MhiiPraew.jpg",
         twitter: "@MhiiPraew_DMD",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/mhiipraew_dmdbaby",
+        tiktok: "https://www.tiktok.com/@mhiipraew_dmdbabys",
         parents: [
           { name: "Auau",   img: "artists/auau.jpg" },
           { name: "Save", img: "artists/save.jpg" }
@@ -498,6 +540,8 @@
         name: "TMiLK",
         image: "mascots/TMiLK.jpg",
         twitter: "@TMiLK_Domundi",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/tmilk_dmdbaby",
+        tiktok: "https://www.tiktok.com/@tmilk_dmdbabys",
         parents: [
           { name: "Latte",   img: "artists/latte.jpg" },
           { name: "Kim", img: "artists/kim.jpg" }
@@ -509,7 +553,9 @@
       {
         name: "BokBear",
         image: "mascots/BokBear.jpg",
-        twitter: "@BokBear_DMD",          // e.g. "@handle"
+        twitter: "@BokBear__DMD",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/bokbear_dmdbaby",
+        tiktok: "https://www.tiktok.com/@bokbear_dmdbaby",
         parents: [
           { name: "TeeTee",   img: "artists/teetee.jpg" },
           { name: "Por", img: "artists/por.jpg" }
@@ -522,6 +568,8 @@
         name: "Jessy",
         image: "mascots/Jessy.jpg",
         twitter: "@Jessy_Domundi",          // e.g. "@handle"
+        instagram: "https://www.instagram.com/jessy_dmdbaby",
+        tiktok: "https://www.tiktok.com/@jessy_dmdbaby",
         parents: [
           { name: "Jamessu",   img: "artists/Jamessu.jpg" },
           { name: "Jamessu", img: "artists/Jamessu.jpg" }
@@ -536,6 +584,8 @@
       //   name: "Mascot Name",
       //   image: "mascots/filename.png",
       //   twitter: "@handle",
+      //   instagram: "https://www.instagram.com/handle",
+      //   tiktok: "https://www.tiktok.com/@handle",
       //   parents: [
       //     { name: "Artist1", img: "artists/artist1.jpg" },
       //     { name: "Artist2", img: "artists/artist2.jpg" }
@@ -591,6 +641,17 @@
 
       const handle = (m.twitter || '').replace(/^@/, '').trim();
 
+      const socials = [
+        { label: 'Instagram', url: (m.instagram || '').trim() },
+        { label: 'TikTok',    url: (m.tiktok || '').trim() }
+      ].filter(s => s.url);
+
+      const socialsHTML = socials.length
+        ? `<div class="mascot-socials">${socials.map(s =>
+            `<a class="social-pill" href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`
+          ).join('')}</div>`
+        : '';
+
       return `
         <div class="mascot-card">
           <div class="family">
@@ -603,6 +664,7 @@
           <div class="mascot-body">
             <div class="mascot-name">${m.name}</div>
             ${handle ? `<a class="mascot-kin" href="https://x.com/${handle}" target="_blank">@${handle}</a>` : ''}
+            ${socialsHTML}
             ${m.about ? `<div class="mascot-about">${m.about}</div>` : ''}
             ${factsHTML}
             ${linksHTML}
