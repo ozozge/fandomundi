@@ -74,13 +74,13 @@
     }
 
     /* ── HOME BOXES (Today in Bangkok + Currently on air) ── */
-    .home-boxes {
-      margin: 50px 60px 0;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
-      align-items: stretch;
-    }
+.home-boxes {
+  margin: 50px 60px 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
 
     .home-box {
       background: rgba(255,255,255,0.05);
@@ -131,7 +131,38 @@
     }
 
     .box-link:hover { color: #f26a00; }
+/* quick news */
+.news-list { list-style: none; padding: 0; margin: 0; }
+.news-list a { color: #D46A1F; font-weight: 700; text-decoration: none; }
 
+.news-list li {
+  position: relative;
+  font-size: 13px;
+  line-height: 1.45;
+  padding: 9px 0 9px 16px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.news-list li:first-child { border-top: none; padding-top: 0; }
+
+.news-list li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 15px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #D46A1F;
+}
+
+.news-list li:first-child::before { top: 6px; }
+
+/* medium screens: 2 boxes on top, on-air box full width below */
+@media (max-width: 1100px) {
+  .home-boxes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-boxes .home-box:last-child { grid-column: 1 / -1; }
+}
     /* today's events */
     .today-list { list-style: none; padding: 0; margin: 0; }
 
@@ -307,6 +338,21 @@
 
     <div class="home-box">
       <div class="home-box-head">
+        <h2>Quick News</h2>
+        <span class="box-sub">Dec 23</span>
+      </div>
+      <ul class="news-list">
+        <li>Congrats to Teetee on his graduation! 🎓</li>
+        <li>Hug E-Lhee finished Q23, Yourtuber Q17, Magic Lover Q16</li>
+        <li>Dexx's 4th single is out! Don't forget to watch the MV (click the pic in the carousel)</li>
+        <li>TeeTeePor are #1 nominees for 2026 ON-SCREEN COUPLE OF THE YEAR! <a href="https://www.starfocus.online/season/drama/couple/1074" target="_blank">Vote here</a> until 1.4.2027 </li>
+        <li>Congrats FirstOne for 8/7 reaching 2M </li>
+        <li>TleFirstOne crowned BL Pair of the Year with 31.63% of the vote on Line </li>   
+      </ul>
+    </div>
+
+    <div class="home-box">
+      <div class="home-box-head">
         <h2><span class="onair-dot"></span>Currently on air</h2>
       </div>
       <div id="onAirList"></div>
@@ -419,7 +465,7 @@
     const onAir = ON_AIR;
 
     if (onAir.length === 0) {
-      box.innerHTML = `<p class="today-empty">There is no drama on air until early 2027. We are all waiting for Yourtuber, Hug E-Lhee, Magic Lover, Friend Benefit, 20 Lists, and Restart in 2027! While waiting, why not look at past dramas?</p>`;
+      box.innerHTML = `<p class="today-empty">There is no drama on air until early 2027. We are all waiting for Yourtuber, Hug E-Lhee, Magic Lover, Friend Benefit, 20 Lists, and Restart in 2027! While waiting, look at the past dramas!</p>`;
       return;
     }
 
