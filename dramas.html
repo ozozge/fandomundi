@@ -338,6 +338,46 @@
       font-weight: 700;
     }
 
+    /* Clickable actor names */
+    .cast-names .cast-name {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      padding: 0;
+      margin: 0;
+      cursor: pointer;
+      text-align: left;
+      transition: color 0.15s;
+    }
+
+    .cast-names .cast-name:hover,
+    .cast-names .cast-name:focus-visible {
+      color: var(--orange-bright);
+      text-decoration: underline;
+    }
+
+    .cast-names .cast-name.active {
+      color: var(--orange-bright);
+      font-weight: 700;
+    }
+
+    /* "Net ✕" chip shown while an actor filter is on */
+    .actor-chip {
+      font-family: 'Nunito', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      margin-left: 10px;
+      border-radius: 20px;
+      border: 1px solid var(--orange);
+      background: var(--orange);
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .actor-chip[hidden] { display: none; }
+
     /* ── WATCH LINKS ── */
     .watch-links {
       border-top: 1px solid rgba(255,255,255,0.08);
@@ -487,7 +527,10 @@
     </select>
   </div>
 
-  <p class="results-bar" id="resultsCount"></p>
+  <div class="results-bar">
+    <span id="resultsCount"></span>
+    <button type="button" class="actor-chip" id="actorChip" hidden></button>
+  </div>
 
   <!-- ── DRAMA GRID ── -->
   <div class="drama-grid" id="dramaGrid"></div>
@@ -539,7 +582,7 @@
         imdb: 6.4,
         mdl: 6.9,
         main: ["Ohm"],
-        supporting: [],
+        supporting: ["Namping"],
         links: [
           { label: "Youku", url: "https://www.youku.tv/v/v_show/id_XNjIzMDY3MzE4OA==.html?s=acbfc1fe6bf948f7a3f7" }
         ]
@@ -646,8 +689,9 @@
         episodes: 12,
         imdb: 8.6,
         mdl: 8.9,
-        main: ["Teetee","Por"],
+        main: ["TeeTee","Por"],
         supporting: ["North","Otto","Wave","Thee"],
+        guest: ["Nat","Max", "Yim","Fifa", "Phupha","Jamessu","Pete","Nunew"], 
         links: [
             { label: "iQIYI", url: "https://www.iq.com/play/136evsn4yb1"},
             { label: "Netflix", url:"https://www.netflix.com/watch/82755498?source=35"}          
@@ -659,7 +703,7 @@
         poster: "posters/friendbenefit.jpg",
         imdb: null,
         mdl: null,
-        main: ["Teetee","Por"],
+        main: ["TeeTee","Por"],
         supporting: ["Auau","Save","Tutor","Yim","Jamessu"],
         links: [
         ]
@@ -673,6 +717,7 @@
         mdl: 8.6,
         main: ["Namping","Keng"],
         supporting: ["Firstone","Tle","Net","Pung","Patji"],
+        guest: ["Kong","Mark"],
         links: [
             { label: "iQIYI", url: "https://www.iq.com/album/khemjira-2025-27gzbsazvb5?lang=en_us"},
             { label: "Netflix", url: "https://www.netflix.com/title/82755470"}
@@ -686,8 +731,8 @@
         imdb: "8.2",
         mdl: "8.5",
         main: ["Namping","Keng"],
-        supporting: ["Firstone","Tle","Net","North","Otto","Copper","Fifa"],
-        guest: ["North","Otto","Copper","Fifa"],
+        supporting: ["Firstone","Tle","Net"],
+        guest: ["North","Otto","Copper","Fifa","JJ"],
         links: [
             { label: "iQIYI", url: "https://www.iq.com/album/khemjira-forever-2026-1fe1edogkkt?lang=en_us"}
         ]
@@ -700,7 +745,8 @@
         imdb: 8.5,
         mdl: 8.6,
         main: ["Net","JJ"],
-        supporting: ["Kim","Latte"],
+        supporting: ["Kim","Latte","Gems"],
+        guest: ["Tutor","Yim","Zee","Nunew","Copper"],        
         links: [
             { label: "iQIYI", url: "https://www.iq.com/album/love-upon-a-time-2026-1ngjhe8ojoh?lang=en_us"},
             { label: "Netflix", url: "https://www.netflix.com/title/82755556"}
@@ -734,6 +780,7 @@
         mdl: 7.2,
         main: ["Nat","Max"],
         supporting: ["Nunew","Zee","Yim","Tutor"],
+        guest: ["Poppy","Gems","Kong"],
         links: [
             { label: "iQIYI", url: "https://www.iq.com/album/naughty-babe-un-cut-2023-282ww9bznwd"}
         ]
@@ -786,7 +833,8 @@
         imdb: 7.6,
         mdl: 8.2,
         main: ["Kong","Thomas"],
-        supporting: ["Por","Teetee","Auau","Save","Patji"],
+        supporting: ["Por","TeeTee","Auau","Save","Patji"],
+        guest: ["Wave","Poppy"],
         links: [
             { label: "iQIYI", url: "https://www.iq.com/album/your-sky-2024-fau577dkn9" }
         ]
@@ -799,7 +847,8 @@
         imdb: null,
         mdl: 7.9,
         main: ["Kong","Thomas"],
-        supporting: ["Por","Teetee","Auau","Save","Patji"],
+        supporting: ["Por","TeeTee","Auau","Save","Patji"],
+        guest: ["Ryujin","Gems"],
         links: [
             { label: "iQIYI", url: "https://www.iq.com/album/your-sky-of-us-2025-1e4f5x38x61?lang=en_us" }
         ]
@@ -871,6 +920,7 @@
         mdl: 8.2,
         main: ["Nunew","Zee"],
         supporting: ["Nat","Max","Yim","Tutor","Poppy"],
+        guest: ["Mark","Tommy","Jimmy","Jamessu","Net","Park"],
         links: [
             { label: "iQIYI", url: "https://www.iq.com/album/cutie-pie-2022-1yb4ckr8p0d" },
               { label: "Viki", url: "https://www.viki.com/tv/38416c-cutie-pie#episodes" }
@@ -1142,6 +1192,7 @@
         imdb: 7.7,
         mdl: 7.7,
         main: ["Tutor","Yim"],
+        guest: ["Mark","Nat","Auau","Jimmy","Ohm","Save","Max","Keng"],
         links: [
           { label: "GagaOOLala", url: "https://www.gagaoolala.com/en/videos/7398/chermchey-2026" }
         ]
@@ -1292,6 +1343,14 @@
     let activeYear = 'all';
     let searchQuery = '';
     let sortBy = 'default';
+    let activeActor = '';   // set by clicking a cast name (exact match)
+
+    // Turns a cast name into a clickable button (placeholders like "...drama main cast..." stay plain text)
+    function castName(name) {
+      if (name.startsWith('...')) return name;
+      const isActive = name.toLowerCase() === activeActor.toLowerCase();
+      return `<button type="button" class="cast-name${isActive ? ' active' : ''}" data-actor="${name}">${name}</button>`;
+    }
 
     function buildCard(drama) {
       const supporting = drama.supporting || [];
@@ -1310,12 +1369,12 @@
         ? `<div class="drama-episodes">${drama.episodes} episode${drama.episodes === 1 ? '' : 's'}</div>`
         : '';
 
-      const mainHTML = drama.main.map(n => `<span class="main-cast">${n}</span>`).join(', ');
+      const mainHTML = drama.main.map(n => `<span class="main-cast">${castName(n)}</span>`).join(', ');
       const supHTML  = supporting.length
-        ? `<div class="cast-row"><div class="cast-label">Supporting</div><div class="cast-names">${supporting.join(', ')}</div></div>`
+        ? `<div class="cast-row"><div class="cast-label">Supporting</div><div class="cast-names">${supporting.map(castName).join(', ')}</div></div>`
         : '';
       const guestHTML = guest.length
-        ? `<div class="cast-row"><div class="cast-label">Guest</div><div class="cast-names">${guest.join(', ')}</div></div>`
+        ? `<div class="cast-row"><div class="cast-label">Guest</div><div class="cast-names">${guest.map(castName).join(', ')}</div></div>`
         : '';
 
       const linksHTML = drama.links.length
@@ -1358,9 +1417,11 @@
 
       const filtered = dramas.filter(d => {
         const yearMatch = activeYear === 'all' || String(d.year) === String(activeYear);
-        const allCast = [...d.main, ...(d.supporting || []), ...(d.guest || [])].join(' ').toLowerCase();
+        const castList = [...d.main, ...(d.supporting || []), ...(d.guest || [])];
+        const allCast = castList.join(' ').toLowerCase();
+        const actorMatch = !activeActor || castList.some(n => n.toLowerCase() === activeActor.toLowerCase());
         const castMatch = !query || allCast.includes(query) || d.title.toLowerCase().includes(query);
-        return yearMatch && castMatch;
+        return yearMatch && castMatch && actorMatch;
       });
       filtered.sort((a, b) => {
         if (sortBy === 'year') {
@@ -1384,16 +1445,47 @@
           ? `${dramas.length} dramas`
           : `${filtered.length} of ${dramas.length} dramas`;
 
+      const chip = document.getElementById('actorChip');
+      chip.hidden = !activeActor;
+      chip.textContent = `${activeActor} ✕`;
+      chip.setAttribute('aria-label', `Clear ${activeActor} filter`);
+
       document.getElementById('totalCount').textContent =
         `${dramas.length} dramas · Dramas that are not all produced by Domundi, but feature at least one Domundi artist in a lead role or multiple Domundi artists in supporting roles.`;
     }
 
     // Year filter clicks
+    function setYear(year) {
+      activeYear = year;
+      document.querySelectorAll('.filter-btn').forEach(b =>
+        b.classList.toggle('active', b.dataset.year === String(year)));
+    }
+
     document.querySelector('.filter-group').addEventListener('click', e => {
       if (!e.target.matches('.filter-btn')) return;
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      e.target.classList.add('active');
-      activeYear = e.target.dataset.year;
+      setYear(e.target.dataset.year);
+      render();
+    });
+
+    // Actor name clicks: show everything that actor is in (click again to clear)
+    document.getElementById('dramaGrid').addEventListener('click', e => {
+      const btn = e.target.closest('.cast-name');
+      if (!btn) return;
+      const name = btn.dataset.actor;
+      if (name.toLowerCase() === activeActor.toLowerCase()) {
+        activeActor = '';
+      } else {
+        activeActor = name;
+        searchQuery = '';
+        document.getElementById('actorSearch').value = '';
+        setYear('all');
+      }
+      render();
+      document.querySelector('.filters-wrap').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('actorChip').addEventListener('click', () => {
+      activeActor = '';
       render();
     });
 
@@ -1405,6 +1497,7 @@
     // Actor search
     document.getElementById('actorSearch').addEventListener('input', e => {
       searchQuery = e.target.value;
+      activeActor = '';   // typing starts a fresh search
       render();
     });
 
