@@ -1,821 +1,142 @@
 [
   {
-    "date": "12/17/2026",
-    "event": "BURBERRY FESTIVE POP-UP",
-    "time": "4 PM",
+    "date": "01/03/2027",
+    "event": "THE HAPPY CREW WITH PATJI",
+    "time": "12:30 PM",
     "artists": [
-      "Thomas"
-    ]
-  },
-  {
-    "date": "12/17/2026",
-    "event": "TAKE TOYS X SIAM CENTER : WISH UPON A STAR",
-    "time": "4 PM",
-    "artists": [
-      "TeeTee",
-      "Por"
-    ]
-  },
-  {
-    "date": "12/17/2026",
-    "event": "TAKE TOYS X SEEK'N KEEP : A WISH COME TRUE WITH TEETEEPOR",
-    "time": "6 PM",
-    "artists": [
-      "TeeTee",
-      "Por"
-    ]
-  },
-  {
-    "date": "12/17/2026",
-    "event": "MOS BURGER MEET AND EAT WITH AUAUSAVE",
-    "time": "6:30 PM",
-    "artists": [
-      "AuAu",
-      "Save"
-    ]
-  },
-  {
-    "date": "12/17/2026",
-    "event": "TAKE TOYS LIVE WITH TEETEEPOR",
-    "time": "9 PM",
-    "artists": [
-      "TeeTee",
-      "Por"
-    ]
-  },
-  {
-    "date": "12/18/2026",
-    "event": "WARM WISHES, BRIGHT MOMENTS WITH TEETEEPOR",
-    "time": "12 PM",
-    "artists": [
-      "TeeTee",
-      "Por"
-    ]
-  },
-  {
-    "date": "12/18/2026",
-    "event": "JUST WEAR VDL WITH RYUJIN & PATJI",
-    "time": "1:30 PM",
-    "artists": [
-      "Ryujin",
       "Patji"
     ]
   },
   {
-    "date": "12/18/2026",
-    "event": "YOU'RE MY CHRISTMAS GIFT IGNITE X AUAU",
-    "time": "6 PM",
+    "date": "01/09/2027",
+    "event": "SKIN EDITOR PRESENTS INTO THE WILD WITH TEETEEPOR IN KHAOYAI",
+    "time": "All Day",
     "artists": [
-      "AuAu"
+      "Teetree",
+      "Por"
     ]
   },
   {
-    "date": "12/18/2026",
-    "event": "DESTINY CLINIC",
-    "time": "6 PM",
+    "date": "01/09/2027",
+    "event": "MR. FANBOY SIGNAL IN HONG KONG",
+    "time": "12 PM",
     "artists": [
-      "Save"
+      "AuAu",
+      "Save",
+      "Jamessu",
+      "Ryujin",
+      "Patji",
+      "Nan"
     ]
   },
   {
-    "date": "12/18/2026",
-    "event": "TAOKAENOI X NORTHOTTO MAGIC UNIVERSE : THE MAGIC BEGINS",
-    "time": "6 PM",
-    "artists": [
-      "North",
-      "Otto"
-    ]
-  },
-  {
-    "date": "12/18/2026",
-    "event": "THE MALL LIFESTORE KEEPERS CLUB KEEP WHAT YOU LOVE",
-    "time": "6:30 PM",
-    "artists": [
-      "Tutor",
-      "Yim"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "NUNEW",
-    "time": "TBC",
-    "artists": [
-      "NuNew"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "KENG NAMPING FAN MEETING IN HONG KONG",
-    "time": "TBC",
+    "date": "01/09/2027",
+    "event": "KORIKO",
+    "time": "5 PM",
     "artists": [
       "Keng",
       "Namping"
     ]
   },
   {
-    "date": "12/19/2026",
-    "event": "SPECIAL TRIP 2 DAYS 1 NIGHT BY HONAH LEE",
+    "date": "01/10/2027",
+    "event": "SKIN EDITOR PRESENTS INTO THE WILD WITH TEETEEPOR IN KHAOYAI",
     "time": "All Day",
-    "artists": [
-      "Latte",
-      "Kim"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "SUN-SAFE & FAN-FUN!",
-    "time": "1 PM",
-    "artists": [
-      "AuAu",
-      "Save"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "SCOOPIFY CHOCOLATE MINT WITH YIM",
-    "time": "3 PM",
-    "artists": [
-      "Yim"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "FRESH & SOFT EXCLUSIVE WITH THOMAS & KONG",
-    "time": "4 PM",
-    "artists": [
-      "Thomas",
-      "Kong"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "APEX 31 YEARS OF TRUST",
-    "time": "6 PM",
-    "artists": [
-      "Net",
-      "JJ"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "MERRY MOMENT WITH FIFA",
-    "time": "8 PM",
-    "artists": [
-      "Fifa"
-    ]
-  },
-  {
-    "date": "12/19/2026",
-    "event": "THE MALL LIFESTORE KEEPERS CLUB KEEP WHAT YOU LOVE",
-    "time": "4:30 PM",
-    "artists": [
-      "Tle",
-      "FirstOne"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "Special Trip 2 Days 1 Night by Honah Lee",
-    "time": "All Day",
-    "artists": [
-      "Latte",
-      "Kim"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "Dream Stadium : Paint Your Dream Space by Big One",
-    "time": "10 AM - 4:30 PM",
-    "artists": [
-      "Ton"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "DMD Gen1 Christmas Fanmeeting in Japan",
-    "time": "12 PM - 4:30 PM",
-    "artists": [
-      "Mark",
-      "Max",
-      "Poppy",
-      "Zee",
-      "Park",
-      "Tommy",
-      "Jimmy"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "Friendly Me December to Remember Exclusive Dinner with AuAu",
-    "time": "1 PM",
-    "artists": [
-      "AuAu"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "Saijai Heartbeat Scrub with James Su",
-    "time": "2 PM",
-    "artists": [
-      "Jamessu"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "Winter Market",
-    "time": "2 PM",
-    "artists": [
-      "OhAe"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "TeeTee's Graduation Celebration Presented by True5G",
-    "time": "4 PM",
-    "artists": [
-      "TeeTee"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "TLE Matimun 1st Single Pretend Showcase",
-    "time": "4 PM",
-    "artists": [
-      "Tle"
-    ]
-  },
-  {
-    "date": "12/20/2026",
-    "event": "TLE Matimun 1st Single Pretend Showcase",
-    "time": "4 PM",
-    "artists": [
-      "Rainy"
-    ]
-  },
-  {
-    "date": "12/21/2026",
-    "event": "Moshi Moshi Samyan Mitrtown Grand Opening Event with AuAuSave",
-    "time": "5 PM",
-    "artists": [
-      "AuAu",
-      "Save"
-    ]
-  },
-  {
-    "date": "12/22/2026",
-    "event": "LeeMember x AuAuSave",
-    "time": "7 PM",
-    "artists": [
-      "AuAu",
-      "Save"
-    ]
-  },
-  {
-    "date": "12/23/2026",
-    "event": "Everpink Christmas Daydream with Reonn",
-    "time": "10 AM",
-    "artists": [
-      "Reeonn"
-    ]
-  },
-  {
-    "date": "12/23/2026",
-    "event": "Everpink Christmas Wonderland with Teddy",
-    "time": "3 PM",
-    "artists": [
-      "Teddy"
-    ]
-  },
-  {
-    "date": "12/23/2026",
-    "event": "Line Man Live",
-    "time": "5 PM",
     "artists": [
       "TeeTee",
       "Por"
     ]
   },
   {
-    "date": "12/23/2026",
-    "event": "Special Screening Marvel Studios' Avengers Doomsday",
-    "time": "6 PM",
-    "artists": [
-      "Thomas",
-      "Kong"
-    ]
-  },
-  {
-    "date": "12/24/2026",
-    "event": "Siam Square Countdown Party 2027 Presented by AIS Siam",
-    "time": "6:30 PM",
-    "artists": [
-      "North",
-      "Otto"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "Mascot Countdown Club: Hug Before Midnight",
-    "time": "11 AM",
-    "artists": [
-      "Teddy",
-      "NongZon"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "Hada Labo Christmas x ZeenuNew",
-    "time": "12 PM",
-    "artists": [
-      "Zee",
-      "NuNew"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "Christmas Wishes & Magical Encounters Party",
-    "time": "12:30 PM",
-    "artists": [
-      "AuAu",
-      "Save"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "Mascot Countdown Club: Hug Before Midnight",
+    "date": "01/10/2027",
+    "event": "HACK YOUR PERFECT KISS EXCLUSIVE FAN SIGN EVENT WITH KENGNAMPING",
     "time": "2 PM",
-    "artists": [
-      "Ton",
-      "Rainy"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "Hada Labo Christmas x TleFirstOne",
-    "time": "4:30 PM",
-    "artists": [
-      "Tle",
-      "FirstOne"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "Bic C Big Happy Christmas",
-    "time": "5 PM",
-    "artists": [
-      "North",
-      "Otto"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "Siam Center Colors Culture The Magical Celebration 2027 The Ice Breaker by PP Krit",
-    "time": "6 PM",
-    "artists": [
-      "Pete",
-      "Reeonn",
-      "Teddy"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "THE CHRISTMAS CELEBRATION",
-    "time": "6:30 PM",
-    "artists": [
-      "Ryujin",
-      "Patji"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "ESPLANADE CHRISTMAS CELEBRATION OF WONDERS",
-    "time": "7 PM",
     "artists": [
       "Keng",
       "Namping",
-      "OhAe"
+      "Ohae"
     ]
   },
   {
-    "date": "12/25/2026",
-    "event": "DR.DH LIVE",
-    "time": "7 PM",
-    "artists": [
-      "Jamessu"
-    ]
-  },
-  {
-    "date": "12/25/2026",
-    "event": "AIS ONLINE DEAL X NUNEW",
-    "time": "7 PM",
-    "artists": [
-      "NuNew"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "PARK CHRISTMAS DAY SPECIAL BY LAITHAI",
-    "time": "TBC",
-    "artists": [
-      "Park"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "WHEN LOVE BLOOMS ONE WINTER, TWO LOVE STORIES",
-    "time": "TBC",
-    "artists": [
-      "TeeTee"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "WHEN SNOW FALLS ONE WINTER, TWO LOVE STORIES",
-    "time": "TBC",
-    "artists": [
-      "Por"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "ENDLESS VACATION WITH ZEENUNEW",
-    "time": "All Day",
-    "artists": [
-      "Zee",
-      "NuNew"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "SPECIAL TRIP BY HONAH LEE",
-    "time": "All Day",
-    "artists": [
-      "Max",
-      "Nat"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "11 AM",
-    "artists": [
-      "Max",
-      "HeartDy"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "FANSIGN IN CHINA",
-    "time": "11 AM",
-    "artists": [
-      "AuAu",
-      "Save"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "LET'S MAKE A WISH WITH NETJJ",
-    "time": "2 PM",
-    "artists": [
-      "Net",
-      "JJ"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "2 PM",
-    "artists": [
-      "JT",
-      "Jookkroo"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "ROBINSON SEASON OF GIVING BY ROVING FOX",
-    "time": "3 PM",
-    "artists": [
-      "Few"
-    ]
-  },
-  {
-    "date": "12/26/2026",
-    "event": "\u7f8e\u7f8e\u9c7cAGLOOCAA X RYUJINPATJI",
-    "time": "7 PM",
-    "artists": [
-      "Ryujin",
-      "Patji"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "YOU ARE MY CHRISTMAS TEETEEOR CHRISTMAS FANSIGN",
-    "time": "TBC",
-    "artists": [
-      "TeeTee",
-      "Por"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
-    "time": "TBC",
-    "artists": [
-      "Fifa",
-      "Pete",
-      "Reeonn",
-      "Teddy"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "ENDLESS VACATION WITH ZEENUNEW",
-    "time": "All Day",
-    "artists": [
-      "Zee",
-      "NuNew"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "SPECIAL TRIP BY HONAH LEE",
-    "time": "All Day",
-    "artists": [
-      "Max",
-      "Nat"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "MERRY CHRISTMAS AFTERNOON TEA WITH TLEFIRSTONE",
-    "time": "11 AM",
-    "artists": [
-      "Tle",
-      "FirstOne"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "11 AM",
-    "artists": [
-      "Otto",
-      "OhAe",
-      "Mr.Toky"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "ROBINSON \u0e2d\u0e34\u0e48\u0e21\u0e2a\u0e38\u0e02 \u0e2d\u0e2d\u0e2a\u0e25\u0e34\u0e19 BY NYOMJEANS",
-    "time": "3 PM",
-    "artists": [
-      "Gems"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "PERCY WATERY SLEEPING MASK WITH RYUJINPATJI",
-    "time": "3 PM",
-    "artists": [
-      "Ryujin",
-      "Patji"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "AMYJANE IN THE GLOW OF NOEL WITH TLEFIRSTONE & RAINY",
-    "time": "6:30 PM",
-    "artists": [
-      "Tle",
-      "FirstOne",
-      "Rainy"
-    ]
-  },
-  {
-    "date": "12/27/2026",
-    "event": "ESPLANADE CHRISTMAS CELEBRATION OF WONDERS",
-    "time": "7:30 PM",
-    "artists": [
-      "Zee",
-      "NuNew",
-      "NongZon"
-    ]
-  },
-  {
-    "date": "12/28/2026",
-    "event": "SASI THE BLESSING BLOSSOM X KENGNAMPING",
-    "time": "TBC",
-    "artists": [
-      "Keng",
-      "Namping"
-    ]
-  },
-  {
-    "date": "12/28/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
-    "time": "TBC",
-    "artists": [
-      "Max",
-      "Nat",
-      "AuAu",
-      "Save",
-      "Ryujin",
-      "Patji"
-    ]
-  },
-  {
-    "date": "12/28/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "11 AM",
+    "date": "01/10/2027",
+    "event": "EVERY SCENT, A MOMENT OF SKINSHIP",
+    "time": "5 PM",
     "artists": [
       "Tutor",
       "Yim",
-      "Alinor"
+      "Poppy"
     ]
   },
   {
-    "date": "12/28/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "2 PM",
-    "artists": [
-      "Reeonn",
-      "MhiiPraew",
-      "Bokbear"
-    ]
-  },
-  {
-    "date": "12/29/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
-    "time": "TBC",
-    "artists": [
-      "Net",
-      "JJ",
-      "North",
-      "Otto"
-    ]
-  },
-  {
-    "date": "12/29/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
-    "time": "TBC",
-    "artists": [
-      "NongZon",
-      "OhAe",
-      "Rainy",
-      "HeartDy",
-      "Alinor",
-      "Jookkroo",
-      "Mr.Toky",
-      "MhiiPraew",
-      "Tmilk",
-      "Bokbear",
-      "Jessy"
-    ]
-  },
-  {
-    "date": "12/29/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "11 AM",
+    "date": "01/11/2027",
+    "event": "Series Screening IQIYI ORIGINAL - NO.1 STUDENT",
+    "time": "10:05 AM",
     "artists": [
       "Copper",
       "Fifa"
     ]
   },
   {
-    "date": "12/30/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
+    "date": "01/11/2027",
+    "event": "OPENING EVENT KURA SUSHI",
+    "time": "1 PM",
+    "artists": [
+      "Thomas",
+      "Kong"
+    ]
+  },
+  {
+    "date": "01/15/2027",
+    "event": "DR.PONG X TEETEEPOR",
     "time": "TBC",
     "artists": [
-      "Zee",
-      "NuNew"
+      "TeeTee",
+      "Por"
     ]
   },
   {
-    "date": "12/30/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
-    "time": "TBC",
-    "artists": [
-      "Tle",
-      "FirstOne"
-    ]
-  },
-  {
-    "date": "12/30/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "11 AM",
-    "artists": [
-      "Jamessu",
-      "Jessy"
-    ]
-  },
-  {
-    "date": "12/30/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "2 PM",
+    "date": "01/15/2027",
+    "event": "CELEBRATE 2027 URANUS CLINIC",
+    "time": "3 PM",
     "artists": [
       "Latte",
-      "Kim",
-      "Tmilk"
+      "Kim"
     ]
   },
   {
-    "date": "12/31/2026",
-    "event": "ONE BANGKOK COUNTDOWN CELEBRATION 2027",
+    "date": "01/16/2027",
+    "event": "LADOR PRESENTS: JOURNEY OF SCENT - THE ONES TO ADORE",
     "time": "TBC",
     "artists": [
-      "Dexx"
+      "TeeTee",
+      "Por"
     ]
   },
   {
-    "date": "12/31/2026",
-    "event": "ONE BANGKOK COUNTDOWN CELEBRATION 2027",
+    "date": "01/16/2027",
+    "event": "SCOOPIFY MATCHA LOVE WITH TEDDY",
     "time": "TBC",
     "artists": [
-      "Keng",
-      "Namping"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "ONE BANGKOK COUNTDOWN CELEBRATION 2027",
-    "time": "TBC",
-    "artists": [
-      "Tle",
-      "FirstOne"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
-    "time": "TBC",
-    "artists": [
-      "Dexx"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "AMAZING THAILAND COUNTDOWN 2027",
-    "time": "TBC",
-    "artists": [
-      "Keng",
-      "Namping"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "MASCOT COUNTDOWN CLUB: HUG BEFORE MIDNIGHT",
-    "time": "TBC",
-    "artists": [
-      "Thee",
-      "Wave"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "PATTAYA COUNTDOWN FESTIVAL 2027",
-    "time": "5 PM",
-    "artists": [
-      "NuNew"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "CENTRALWORLD BANGKOK COUNTDOWN 2027",
-    "time": "5 PM",
-    "artists": [
-      "Tle",
-      "FirstOne"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "SIAM CENTER COLORS CULTURE THE MAGICAL CELEBRATION 2027 THE ICE BREAKER BY PP KRIT",
-    "time": "TBC",
-    "artists": [
-      "North",
-      "Otto"
-    ]
-  },
-  {
-    "date": "12/31/2026",
-    "event": "THE MALL LIFESTORE THE GREAT HAPPY NEW YEAR",
-    "time": "6 PM",
-    "artists": [
-      "Fifa",
-      "Pete",
-      "Reeonn",
       "Teddy"
     ]
   },
   {
-    "date": "12/31/2026",
-    "event": "WESTGATE COUNTDOWN 2027: LIGHT BEYOND TIME",
-    "time": "8:30 PM",
+    "date": "01/16/2027",
+    "event": "THE KLINIQUE PRESENT 'ZEE YOU NEW YEAR'S CELEBRATION WITH ZEENUNEW'",
+    "time": "2 PM",
     "artists": [
-      "Net",
-      "JJ",
-      "Latte",
-      "Kim"
+      "Zee",
+      "NuNew",
+      "Nongzon"
+    ]
+  },
+  {
+    "date": "01/16/2027",
+    "event": "COOK & LOBSTER'S MAILMORY WITH KENG-NAMPING",
+    "time": "6 PM",
+    "artists": [
+      "Keng",
+      "Namping"
     ]
   }
 ]
