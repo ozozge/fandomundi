@@ -17,7 +17,8 @@ bearer_token = os.getenv("X_BEARER_TOKEN")
 anthropic_key = os.getenv("ANTHROPIC_KEY")
 
 # --- Change this URL biweekly to point at the tweet with the current schedule ---
-TARGET_TWEET_URL = "https://x.com/DomundiTV/status/2133373421463756942"
+TARGET_TWEET_URL = "https://x.com/DomundiTV/status/2138591007608303947"
+
 
 
 name_corrections = {
