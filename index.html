@@ -132,6 +132,12 @@
 
     .box-link:hover { color: #f26a00; }
 /* quick news */
+.news-date { display: block; margin-bottom: 8px; }
+.news-list + .news-date {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
 .news-list { list-style: none; padding: 0; margin: 0; }
 .news-list a { color: #D46A1F; font-weight: 700; text-decoration: none; }
 
@@ -271,6 +277,68 @@
       .whats-new h2 { font-size: 16px; }
       .update-list li { font-size: 13px; }
     }
+    /* ── FAN POLL ── */
+    .poll-bar {
+      margin: 50px 60px 0;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(212,106,31,0.5);
+      border-radius: 12px;
+      padding: 18px 20px;
+      font-family: 'Nunito', sans-serif;
+      color: #fff;
+    }
+
+    .poll-bar form {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+      gap: 20px;
+      align-items: end;
+    }
+
+    .poll-bar p { font-size: 13px; color: rgba(255,255,255,0.6); margin: 0; }
+    .poll-bar .poll-intro { grid-column: 1 / -1; font-size: 15px; font-weight: 700; color: #f26a00; }
+    .poll-optional { font-weight: 400; color: rgba(255,255,255,0.6); }
+    .poll-bar label { font-size: 13px; font-weight: 700; }
+
+    .poll-bar select {
+      display: block;
+      width: 100%;
+      height: 44px;
+      margin-top: 6px;
+      padding: 0 10px;
+      font-family: inherit;
+      font-size: 16px;
+      color: #fff;
+      background: #2a2a2a;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 8px;
+    }
+
+    .poll-bar button {
+      height: 44px;
+      padding: 0 28px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a1a1a;
+      background: #f26a00;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .poll-bar button:disabled { opacity: 0.5; cursor: default; }
+    .poll-bar .poll-error { grid-column: 1 / -1; color: #ff9b8f; }
+    .poll-bar .poll-thanks { font-size: 15px; font-weight: 700; color: #fff; text-align: center; }
+
+    @media (max-width: 1100px) {
+      .poll-bar form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 720px) {
+      .poll-bar { margin: 36px 16px 0; padding: 14px 16px; }
+      .poll-bar form { grid-template-columns: 1fr; gap: 14px; }
+    }
   </style>
 </head>
 <body>
@@ -322,6 +390,95 @@
     <div class="peek-dots" id="peekDots"></div>
   </div>
 
+  <!-- ── FAN POLL ── to remove it later, delete this section and the FAN POLL script at the bottom -->
+  <section class="poll-bar">
+    <form name="artist-poll" method="POST" data-netlify="true" id="artistPoll">
+      <input type="hidden" name="form-name" value="artist-poll">
+      <p class="poll-intro">I will announce the results once I have the numbers 🙂</p>
+      <label>Just for fun; who are your favorite partners?
+        <select name="partners" required>
+          <option value="">Choose one</option>
+          <option>AuAuSave</option>
+          <option>CopperFifa</option>
+          <option>FewGems</option>
+          <option>JTOhm</option>
+          <option>KengNamping</option>
+          <option>LatteKim</option>
+          <option>MaxNat</option>
+          <option>NetJJ</option>
+          <option>NorthOtto</option>
+          <option>RyujinPatji</option>
+          <option>TeeTeePor</option>
+          <option>TheeWave</option>
+          <option>ThomasKong</option>
+          <option>TleFirstOne</option>
+          <option>TutorYim</option>
+          <option>ZeeNunew</option>
+        </select>
+      </label>
+      <label>Which country are you from?
+        <select name="country" id="pollCountry" required>
+          <option value="">Choose one</option>
+        </select>
+      </label>
+      <label>Your favorite solo? <span class="poll-optional">(optional)</span>
+        <select name="solo">
+          <option value="">Choose one</option>
+          <option>AuAu</option>
+          <option>Copper</option>
+          <option>Few</option>
+          <option>Fifa</option>
+          <option>FirstOne</option>
+          <option>Gems</option>
+          <option>Jamessu</option>
+          <option>Jimmy</option>
+          <option>JJ</option>
+          <option>JT</option>
+          <option>Keng</option>
+          <option>Kim</option>
+          <option>Kong</option>
+          <option>Latte</option>
+          <option>Mark</option>
+          <option>Max</option>
+          <option>Namping</option>
+          <option>Nan</option>
+          <option>Nat</option>
+          <option>Net</option>
+          <option>Nick</option>
+          <option>Nine</option>
+          <option>North</option>
+          <option>Nunew</option>
+          <option>Ohm</option>
+          <option>Otto</option>
+          <option>Park</option>
+          <option>Patji</option>
+          <option>Pete</option>
+          <option>Phupha</option>
+          <option>Poppy</option>
+          <option>Por</option>
+          <option>Porsche</option>
+          <option>Pung</option>
+          <option>Reeonn</option>
+          <option>Ryujin</option>
+          <option>Save</option>
+          <option>Teddy</option>
+          <option>TeeTee</option>
+          <option>Thee</option>
+          <option>Thomas</option>
+          <option>Tle</option>
+          <option>Tommy</option>
+          <option>Ton</option>
+          <option>Tutor</option>
+          <option>Wave</option>
+          <option>Yim</option>
+          <option>Zee</option>
+        </select>
+      </label>
+      <button type="submit">Vote</button>
+      <p class="poll-error" id="pollError" role="alert" hidden>Something went wrong, please try again.</p>
+    </form>
+  </section>
+
   <!-- ── HOME BOXES ── today's events come from schedule.json, on-air dramas from the ON_AIR list in the script at the bottom -->
 <section class="home-boxes">
   <div class="home-box">
@@ -336,18 +493,23 @@
   <div class="home-box">
     <div class="home-box-head">
       <h2>Quick News</h2>
-      <span class="box-sub">Dec 31</span>
     </div>
+
+    <span class="box-sub news-date">Jan 1</span>
+    <ul class="news-list">
+      <li>I am trying to add reliable Twitter translators. Please feel free to <a href="https://fandomundi.com/contact" target="_blank" rel="noopener">send</a> your favorite accounts via message.</li>
+    </ul>
+
+    <span class="box-sub news-date">Dec 31</span>
     <ul class="news-list">
       <li>Workshops for 30 Days of Us, new BL starring NetJJ, have officially begun.</li>
     </ul>
 
-    <div class="home-box-head">
-      <span class="box-sub">Dec 23</span>
-    </div>
+    <span class="box-sub news-date">Dec 23</span>
     <ul class="news-list">
       <li>TeeTeePor are #1 nominees for 2026 ON-SCREEN COUPLE OF THE YEAR! <a href="https://www.starfocus.online/season/drama/couple/1074" target="_blank" rel="noopener">Vote here</a> until 1.4.2027</li>
     </ul>
+
   </div>
 
     <div class="home-box">
@@ -546,6 +708,11 @@
     peekSlides[peekCurrent].classList.add('active');
     document.querySelectorAll('.peek-dot')[peekCurrent].classList.add('active');
 
+    centerPeek();
+  }
+
+  // lines the current slide up with the middle of the carousel
+  function centerPeek() {
     const wrap = document.getElementById('carouselWrap');
     const slide = peekSlides[peekCurrent];
     const wrapCenter = wrap.offsetWidth / 2;
@@ -562,7 +729,17 @@
   }
 
   peekGoTo(0);
-  restartCarouselTimer();
+
+  // re-center as images load (their widths are unknown before that) and on resize
+  peekSlides.forEach(img => img.addEventListener('load', centerPeek));
+  window.addEventListener('resize', centerPeek);
+
+  // once the page is fully loaded, or reopened with the back button,
+  // start from the first image in the list
+  window.addEventListener('pageshow', () => {
+    peekGoTo(0);
+    restartCarouselTimer();
+  });
 
   document.getElementById('peekPrev').addEventListener('click', () => {
     peekGoTo(peekCurrent - 1);
@@ -574,5 +751,47 @@
     restartCarouselTimer();
   });
 </script>
+  <script>
+  // ─────────────────────────────────────────────
+  // FAN POLL — votes go to Netlify > Forms > artist-poll
+  // ─────────────────────────────────────────────
+  (() => {
+    const form = document.getElementById('artistPoll');
+    const country = document.getElementById('pollCountry');
+    const showThanks = () => { form.parentElement.innerHTML = '<p class="poll-thanks" role="status">Thanks for voting! Results coming soon 👀</p>'; };
+
+    let voted = false;
+    try { voted = localStorage.getItem('artistPollVoted') === '1'; } catch {}
+    if (voted) { showThanks(); return; }
+
+    const codes = 'AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI KH CM CA CV CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI XK KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG KP MK NO OM PK PW PS PA PG PY PE PH PL PT PR QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW'.split(' ');
+    const names = new Intl.DisplayNames(['en'], { type: 'region' });
+    codes.map(c => names.of(c))
+      .sort((a, b) => a.localeCompare(b))
+      .concat('Other')
+      .forEach(n => country.add(new Option(n, n)));
+
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const button = form.querySelector('button');
+      const error = document.getElementById('pollError');
+      button.disabled = true;
+      error.hidden = true;
+      try {
+        const res = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(form)).toString()
+        });
+        if (!res.ok) throw new Error();
+        try { localStorage.setItem('artistPollVoted', '1'); } catch {}
+        showThanks();
+      } catch {
+        button.disabled = false;
+        error.hidden = false;
+      }
+    });
+  })();
+  </script>
 </body>
 </html>
